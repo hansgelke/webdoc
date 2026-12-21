@@ -1,10 +1,10 @@
 # Zephyr project in Zed with GitHub (test\_blinky)
 
-Dec 20, 2026 · @Hans
+Dec 20, 2026 
 
 ## Overview
 
-The result is a standalone Zephyr application called `test_blinky` that blinks the LED on a Raspberry Pi Pico 2. It is edited in Zed with full code completion and is stored in [github.com/hansgelke/test\_blinky](https://github.com/hansgelke/test_blinky).
+The result is a standalone Zephyr application called `test_blinky` that blinks the LED on a Raspberry Pi Pico 2. It is edited in Zed with full code completion and is stored in [github.com/mygitusername/test\_blinky](https://github.com/mygitusername/test_blinky).
 
 The app lives in its own folder, outside the Zephyr workspace. It uses the shared Zephyr tree in `~/zephyrproject`, so the repository holds only your own code.
 
@@ -12,7 +12,7 @@ Prerequisites:
 
 - Zephyr installed as in *Installing Zephyr on macOS* (workspace `~/zephyrproject`, SDK installed)
 - Zed installed
-- An empty GitHub repository: `https://github.com/hansgelke/test_blinky`
+- An empty GitHub repository: `https://github.com/mygitusername/test_blinky`
 
 Final folder layout:
 
@@ -43,7 +43,7 @@ gh auth login        # choose GitHub.com, HTTPS, "Login with a web browser"
 Set your name and email for commits once, if you have not done so:
 
 ```bash
-git config --global user.name "Hans Gelke"
+git config --global user.name "mygitusername"
 git config --global user.email "you@example.com"
 ```
 
@@ -52,7 +52,7 @@ Clone the empty repository into a projects folder:
 ```bash
 mkdir -p ~/projects
 cd ~/projects
-git clone https://github.com/hansgelke/test_blinky.git
+git clone https://github.com/mygitusername/test_blinky.git
 cd test_blinky
 ```
 
@@ -254,7 +254,7 @@ git branch -M main
 git push -u origin main
 ```
 
-The files now appear at [github.com/hansgelke/test\_blinky](https://github.com/hansgelke/test_blinky). After this first push, a plain `git push` is enough.
+The files now appear at [github.com/mygitusername/test\_blinky](https://github.com/mygitusername/test_blinky). After this first push, a plain `git push` is enough.
 
 Zed can do the same from its Git panel (command palette: **git panel: toggle focus**): stage files, write a message, commit and push.
 
@@ -265,7 +265,7 @@ Zed can do the same from its Git panel (command palette: **git panel: toggle foc
 3. Flash with **Zephyr: flash (USB / UF2)** or **Zephyr: flash (debug probe)**.
 4. Commit and push: `git add . && git commit -m "..." && git push`, or use the Git panel.
 
-On another Mac, `git clone https://github.com/hansgelke/test_blinky.git` plus the Zephyr installation is all that is needed.
+On another Mac, `git clone https://github.com/mygitusername/test_blinky.git` plus the Zephyr installation is all that is needed.
 
 | Problem | Fix |
 | --- | --- |
